@@ -2,16 +2,26 @@
   "collections": [
     {
       "id": "col001",
-      "name": "Daily Use Vocabulary",
+      "name": "Words Smart I",
+      "description": "Common English words used in everyday conversations.",
+      "category": "Vocabulary",
+      "icon": "💬",
+      "wordCount": 300,
+      "levels": 6,
+      "file": "smartword2.json"
+    },
+{
+      "id": "col002",
+      "name": "Words Smart II",
       "description": "Common English words used in everyday conversations.",
       "category": "Vocabulary",
       "icon": "💬",
       "wordCount": 500,
-      "levels": 10,
-      "file": "daily-use.json"
+      "levels": 6,
+      "file": "smartword1.json"
     },
     {
-      "id": "col002",
+      "id": "col003",
       "name": "Academic Vocabulary",
       "description": "Important words for academic writing, reading and examinations.",
       "category": "Vocabulary",
@@ -21,7 +31,7 @@
       "file": "academic.json"
     },
     {
-      "id": "col003",
+      "id": "col004",
       "name": "Barron's 333",
       "description": "High Frequency English word. Very important for competitive exams",
       "category": "Vocabulary",
@@ -31,7 +41,7 @@
       "file": "barron333.json"
     },
     {
-      "id": "col004",
+      "id": "col005",
       "name": "Idioms & Expressions",
       "description": "Popular English idioms and expressions used by native speakers.",
       "category": "Idioms and Phrases",
@@ -41,7 +51,7 @@
       "file": "idioms.json"
     },
     {
-      "id": "col005",
+      "id": "col006",
       "name": "Bangla Words",
       "description": "Essential Bangla words with English meanings and pronunciation guides.",
       "category": "Bangla Words",
