@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "wordsmart001",
+    "word": "Faction",
+    "banglaMeaning": "দল",
+    "example": "The party split into two rival factions.",
+    "synonyms": ["Clique", "Camp", "Bloc"],
+    "antonyms": ["Unity", "Harmony", "Consensus"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart002",
+    "word": "Genre",
+    "banglaMeaning": "ধরন/শ্রেণী",
+    "example": "She writes in the mystery genre.",
+    "synonyms": ["Category", "Style", "Class"],
+    "antonyms": ["Mixed", "Unclassified", "Disorder"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart003",
+    "word": "Macroeconomic",
+    "banglaMeaning": "সামষ্টিক অর্থনীতি",
+    "example": "Macroeconomic policies affect the whole country.",
+    "synonyms": ["Large-scale", "National", "Aggregate"],
+    "antonyms": ["Microeconomic", "Localized", "Individual"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart004",
+    "word": "Milieu",
+    "banglaMeaning": "পরিবেশ",
+    "example": "She grew up in an artistic milieu.",
+    "synonyms": ["Environment", "Setting", "Atmosphere"],
+    "antonyms": ["Isolation", "Solitude", "Seclusion"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart005",
+    "word": "Opulent",
+    "banglaMeaning": "বিলাসী",
+    "example": "The opulent palace had golden decorations.",
+    "synonyms": ["Luxurious", "Lavish", "Sumptuous"],
+    "antonyms": ["Modest", "Austere", "Sparse"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart006",
+    "word": "Proletariat",
+    "banglaMeaning": "শ্রমিক শ্রেণী",
+    "example": "The proletariat demanded better wages.",
+    "synonyms": ["Working class", "Laborers", "Wage-earners"],
+    "antonyms": ["Elite", "Aristocracy", "Bourgeoisie"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart007",
+    "word": "Plebeian",
+    "banglaMeaning": "সাধারণ",
+    "example": "His plebeian tastes surprised the rich guests.",
+    "synonyms": ["Common", "Ordinary", "Vulgar"],
+    "antonyms": ["Aristocratic", "Noble", "Refined"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart008",
+    "word": "Provincial",
+    "banglaMeaning": "প্রাদেশিক/সংকীর্ণ",
+    "example": "His provincial thinking limited his opportunities.",
+    "synonyms": ["Narrow-minded", "Local", "Parochial"],
+    "antonyms": ["Cosmopolitan", "Broad-minded", "Global"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart009",
+    "word": "Subordinate",
+    "banglaMeaning": "অধীন",
+    "example": "The subordinate staff followed the manager’s orders.",
+    "synonyms": ["Junior", "Secondary", "Inferior"],
+    "antonyms": ["Superior", "Senior", "Dominant"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart010",
+    "word": "Agenda",
+    "banglaMeaning": "কর্মসূচি",
+    "example": "The meeting agenda was sent yesterday.",
+    "synonyms": ["Schedule", "Plan", "Program"],
+    "antonyms": ["Disorder", "Improvisation", "Aimlessness"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart011",
+    "word": "Aggregate",
+    "banglaMeaning": "সমষ্টি",
+    "example": "The aggregate score determined the winner.",
+    "synonyms": ["Total", "Combined", "Sum"],
+    "antonyms": ["Individual", "Part", "Single"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart012",
+    "word": "Allocate",
+    "banglaMeaning": "বরাদ্দ করা",
+    "example": "The funds were allocated for education.",
+    "synonyms": ["Assign", "Allot", "Distribute"],
+    "antonyms": ["Withhold", "Retain", "Keep"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart013",
+    "word": "Apartheid",
+    "banglaMeaning": "বর্ণবৈষম্য",
+    "example": "Apartheid was abolished in South Africa.",
+    "synonyms": ["Segregation", "Discrimination", "Apartness"],
+    "antonyms": ["Equality", "Integration", "Inclusion"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart014",
+    "word": "Chronological",
+    "banglaMeaning": "কালানুক্রমিক",
+    "example": "Arrange the events in chronological order.",
+    "synonyms": ["Sequential", "Consecutive", "Ordered"],
+    "antonyms": ["Random", "Haphazard", "Unordered"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart015",
+    "word": "Chronology",
+    "banglaMeaning": "কালক্রম",
+    "example": "The book provides a clear chronology of events.",
+    "synonyms": ["Timeline", "Sequence", "History"],
+    "antonyms": ["Chaos", "Anachronism", "Confusion"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart016",
+    "word": "Chronicle",
+    "banglaMeaning": "ইতিহাস/বিবরণ",
+    "example": "The novel chronicles the life of a freedom fighter.",
+    "synonyms": ["Record", "Narrative", "Account"],
+    "antonyms": ["Ignore", "Suppress", "Conceal"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart017",
+    "word": "Disseminate",
+    "banglaMeaning": "ছড়িয়ে দেওয়া",
+    "example": "The news was disseminated quickly online.",
+    "synonyms": ["Spread", "Circulate", "Broadcast"],
+    "antonyms": ["Conceal", "Suppress", "Withhold"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart018",
+    "word": "Extraneous",
+    "banglaMeaning": "অপ্রাসঙ্গিক",
+    "example": "Please remove all extraneous details.",
+    "synonyms": ["Irrelevant", "Unrelated", "Superfluous"],
+    "antonyms": ["Relevant", "Essential", "Pertinent"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart019",
+    "word": "Extrapolate",
+    "banglaMeaning": "অনুমান করা",
+    "example": "We can extrapolate future sales from past data.",
+    "synonyms": ["Project", "Infer", "Estimate"],
+    "antonyms": ["Guess blindly", "Misinterpret", "Ignore"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart020",
+    "word": "Harbinger",
+    "banglaMeaning": "পূর্বসূচক",
+    "example": "Dark clouds are a harbinger of rain.",
+    "synonyms": ["Omen", "Forerunner", "Herald"],
+    "antonyms": ["Follower", "Aftermath", "Result"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart021",
+    "word": "Inaugurate",
+    "banglaMeaning": "উদ্বোধন করা",
+    "example": "The president will inaugurate the new bridge.",
+    "synonyms": ["Initiate", "Launch", "Open"],
+    "antonyms": ["Close", "Terminate", "Conclude"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart022",
+    "word": "Incipient",
+    "banglaMeaning": "প্রারম্ভিক/উদ্ভূত",
+    "example": "The incipient signs of trouble were ignored.",
+    "synonyms": ["Beginning", "Nascent", "Emerging"],
+    "antonyms": ["Mature", "Developed", "Advanced"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart023",
+    "word": "Instigate",
+    "banglaMeaning": "উস্কানি দেওয়া",
+    "example": "He tried to instigate a fight between friends.",
+    "synonyms": ["Provoke", "Inciting", "Stir up"],
+    "antonyms": ["Calm", "Pacify", "Deter"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart024",
+    "word": "Marshal",
+    "banglaMeaning": "সাজিয়ে তোলা",
+    "example": "The teacher marshalled the students into lines.",
+    "synonyms": ["Organise", "Assemble", "Arrange"],
+    "antonyms": ["Disorganise", "Scatter", "Disperse"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart025",
+    "word": "Matriculate",
+    "banglaMeaning": "ভর্তি হওয়া",
+    "example": "She will matriculate at Dhaka University next year.",
+    "synonyms": ["Enrol", "Register", "Admit"],
+    "antonyms": ["Graduate", "Withdraw", "Expel"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart026",
+    "word": "Precedent",
+    "banglaMeaning": "নজির",
+    "example": "This case set a dangerous precedent.",
+    "synonyms": ["Example", "Model", "Standard"],
+    "antonyms": ["Innovation", "Anomaly", "Deviation"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart027",
+    "word": "Precursor",
+    "banglaMeaning": "পূর্বসূচক",
+    "example": "The earthquake was a precursor to the tsunami.",
+    "synonyms": ["Forerunner", "Predecessor", "Harbinger"],
+    "antonyms": ["Result", "Successor", "Consequence"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart028",
+    "word": "Preempt",
+    "banglaMeaning": "পূর্বাধিকার নেওয়া",
+    "example": "The company tried to preempt the competitor.",
+    "synonyms": ["Forestall", "Anticipate", "Prevent"],
+    "antonyms": ["Allow", "Follow", "Yield"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart029",
+    "word": "Premise",
+    "banglaMeaning": "ভিত্তি/যুক্তি",
+    "example": "The entire argument was based on a false premise.",
+    "synonyms": ["Assumption", "Proposition", "Basis"],
+    "antonyms": ["Conclusion", "Outcome", "Inference"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart030",
+    "word": "Provisional",
+    "banglaMeaning": "অস্থায়ী",
+    "example": "The provisional government lasted only six months.",
+    "synonyms": ["Temporary", "Interim", "Provisory"],
+    "antonyms": ["Permanent", "Final", "Definitive"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart031",
+    "word": "Requisite",
+    "banglaMeaning": "প্রয়োজনীয়",
+    "example": "Hard work is the requisite for success.",
+    "synonyms": ["Necessary", "Essential", "Required"],
+    "antonyms": ["Unnecessary", "Optional", "Dispposable"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart032",
+    "word": "Stipulate",
+    "banglaMeaning": "শর্তারোপ করা",
+    "example": "The contract stipulates payment within 30 days.",
+    "synonyms": ["Specify", "Mandate", "Require"],
+    "antonyms": ["Omit", "Waive", "Neglect"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart033",
+    "word": "Agrarian",
+    "banglaMeaning": "কৃষি-সম্পর্কিত",
+    "example": "Bangladesh has a strong agrarian economy.",
+    "synonyms": ["Agricultural", "Rural", "Farming"],
+    "antonyms": ["Industrial", "Urban", "Manufacturing"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart034",
+    "word": "Bucolic",
+    "banglaMeaning": "গ্রাম্য",
+    "example": "The bucolic village scene was very peaceful.",
+    "synonyms": ["Rustic", "Pastoral", "Rural"],
+    "antonyms": ["Urban", "Metropolitan", "Industrial"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart035",
+    "word": "Bovine",
+    "banglaMeaning": "গরুর মতো",
+    "example": "His bovine expression showed he was bored.",
+    "synonyms": ["Cow-like", "Stolid", "Placid"],
+    "antonyms": ["Alert", "Lively", "Sharp"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart036",
+    "word": "Denizen",
+    "banglaMeaning": "বাসিন্দা",
+    "example": "The denizens of the forest include tigers and deer.",
+    "synonyms": ["Inhabitant", "Resident", "Dweller"],
+    "antonyms": ["Outsider", "Visitor", "Foreigner"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart037",
+    "word": "Endemic",
+    "banglaMeaning": "স্থানীয়/স্থানিক",
+    "example": "Malaria is endemic in some rural areas.",
+    "synonyms": ["Native", "Indigenous", "Local"],
+    "antonyms": ["Foreign", "Exotic", "Imported"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart038",
+    "word": "Fauna",
+    "banglaMeaning": "প্রাণীজগত",
+    "example": "The fauna of Sundarbans includes the Royal Bengal tiger.",
+    "synonyms": ["Wildlife", "Animals", "Creatures"],
+    "antonyms": ["Flora", "Vegetation", "Plants"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart039",
+    "word": "Flora",
+    "banglaMeaning": "উদ্ভিদজগত",
+    "example": "The flora of Cox’s Bazar is rich in mangroves.",
+    "synonyms": ["Plants", "Vegetation", "Plant life"],
+    "antonyms": ["Fauna", "Wildlife", "Animals"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart040",
+    "word": "Husbandry",
+    "banglaMeaning": "পশুপালন/কৃষি",
+    "example": "Good husbandry improved the farm’s yield.",
+    "synonyms": ["Farming", "Cultivation", "Stewardship"],
+    "antonyms": ["Neglect", "Mismanagement", "Abandonment"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart041",
+    "word": "Indigenous",
+    "banglaMeaning": "স্থানীয়",
+    "example": "The indigenous people preserved their traditions.",
+    "synonyms": ["Native", "Aboriginal", "Domestic"],
+    "antonyms": ["Imported", "Foreign", "Alien"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart042",
+    "word": "Insular",
+    "banglaMeaning": "সংকীর্ণ/দ্বীপীয়",
+    "example": "His insular attitude made him ignore global trends.",
+    "synonyms": ["Narrow", "Isolated", "Parochial"],
+    "antonyms": ["Open", "Cosmopolitan", "Inclusive"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart043",
+    "word": "Pathology",
+    "banglaMeaning": "রোগতত্ত্ব",
+    "example": "The doctor studied the pathology of the disease.",
+    "synonyms": ["Disease study", "Malady", "Abnormality"],
+    "antonyms": ["Health", "Wellness", "Normality"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart044",
+    "word": "Rustic",
+    "banglaMeaning": "গ্রাম্য",
+    "example": "The rustic cottage had a charming look.",
+    "synonyms": ["Rural", "Bucolic", "Country"],
+    "antonyms": ["Urban", "Sophisticated", "Polished"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart045",
+    "word": "Agnostic",
+    "banglaMeaning": "অজ্ঞেয়বাদী",
+    "example": "He remained agnostic about the existence of God.",
+    "synonyms": ["Doubter", "Skeptic", "Questioner"],
+    "antonyms": ["Believer", "True believer", "Devotee"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart046",
+    "word": "Anarchy",
+    "banglaMeaning": "অরাজকতা",
+    "example": "The country fell into anarchy after the revolution.",
+    "synonyms": ["Chaos", "Lawlessness", "Turmoil"],
+    "antonyms": ["Order", "Governance", "Stability"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart047",
+    "word": "Amoral",
+    "banglaMeaning": "নীতিহীন",
+    "example": "The amoral businessman cared only about profit.",
+    "synonyms": ["Unethical", "Unprincipled", "Amoralistic"],
+    "antonyms": ["Moral", "Ethical", "Principled"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart048",
+    "word": "Demagogue",
+    "banglaMeaning": "জননেতা/উস্কানিদাতা",
+    "example": "The demagogue stirred up the crowd with false promises.",
+    "synonyms": ["Agitator", "Ringleader", "Rabble-rouser"],
+    "antonyms": ["Statesman", "Diplomat", "Peacemaker"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart049",
+    "word": "Dubious",
+    "banglaMeaning": "সন্দেহজনক",
+    "example": "The dubious claim was not believed by anyone.",
+    "synonyms": ["Doubtful", "Questionable", "Suspicious"],
+    "antonyms": ["Certain", "Trustworthy", "Undeniable"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart050",
+    "word": "Heresy",
+    "banglaMeaning": "ধর্মবিরোধী মত",
+    "example": "His ideas were considered heresy by the church.",
+    "synonyms": ["Unorthodoxy", "Dissidence", "Blasphemy"],
+    "antonyms": ["Orthodoxy", "Conformity", "Dogma"],
+    "level": 1
+  },
+  {
+    "id": "wordsmart051",
+    "word": "Ideology",
+    "banglaMeaning": "মতবাদ",
+    "example": "The party follows a strong socialist ideology.",
+    "synonyms": ["Doctrine", "Belief system", "Philosophy"],
+    "antonyms": ["Pragmatism", "Practicality", "Skepticism"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart052",
+    "word": "Iconoclast",
+    "banglaMeaning": "প্রতিমা-ভাঙক",
+    "example": "The iconoclast challenged all old traditions.",
+    "synonyms": ["Rebel", "Nonconformist", "Dissenter"],
+    "antonyms": ["Traditionalist", "Conformist", "Purist"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart053",
+    "word": "Nihilism",
+    "banglaMeaning": "নাস্তিকতা",
+    "example": "His nihilism made him question all values.",
+    "synonyms": ["Nihilistic belief", "Cynicism", "Despair"],
+    "antonyms": ["Optimism", "Idealism", "Faith"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart054",
+    "word": "Orthodox",
+    "banglaMeaning": "রক্ষণশীল",
+    "example": "He follows orthodox religious practices.",
+    "synonyms": ["Traditional", "Conventional", "Established"],
+    "antonyms": ["Liberal", "Unorthodox", "Heterodox"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart055",
+    "word": "Postulate",
+    "banglaMeaning": "অনুমান",
+    "example": "Scientists postulate a new theory.",
+    "synonyms": ["Assume", "Hypothesize", "Posit"],
+    "antonyms": ["Prove", "Refute", "Disprove"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart056",
+    "word": "Proselytize",
+    "banglaMeaning": "ধর্মান্তরিত করা",
+    "example": "The group tried to proselytize new members.",
+    "synonyms": ["Convert", "Evangelize", "Recruit"],
+    "antonyms": ["Discourage", "Deter", "Dissuade"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart057",
+    "word": "Secular",
+    "banglaMeaning": "ধর্মনিরপেক্ষ",
+    "example": "The country follows a secular constitution.",
+    "synonyms": ["Non-religious", "Worldly", "Lay"],
+    "antonyms": ["Religious", "Sacred", "Ecclesiastical"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart058",
+    "word": "Sedition",
+    "banglaMeaning": "রাষ্ট্রদ্রোহ",
+    "example": "The speech was charged with sedition.",
+    "synonyms": ["Treason", "Insurrection", "Subversion"],
+    "antonyms": ["Loyalty", "Allegiance", "Obedience"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart059",
+    "word": "Sacrosanct",
+    "banglaMeaning": "পবিত্র",
+    "example": "The constitution is considered sacrosanct.",
+    "synonyms": ["Inviolable", "Sacred", "Untouchable"],
+    "antonyms": ["Profane", "Violable", "Irreverent"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart060",
+    "word": "Tenet",
+    "banglaMeaning": "মূলনীতি",
+    "example": "One tenet of the religion is non-violence.",
+    "synonyms": ["Principle", "Dogma", "Doctrine"],
+    "antonyms": ["Doubt", "Heretic view", "Disbelief"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart061",
+    "word": "Theology",
+    "banglaMeaning": "ধর্মতত্ত্ব",
+    "example": "He studied theology at university.",
+    "synonyms": ["Religious study", "Divinity", "Doctrine"],
+    "antonyms": ["Science", "Secularism", "Atheism"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart062",
+    "word": "Utopia",
+    "banglaMeaning": "আদর্শ রাষ্ট্র",
+    "example": "His vision of a utopia was unrealistic.",
+    "synonyms": ["Ideal society", "Paradise", "Eden"],
+    "antonyms": ["Dystopia", "Nightmare", "Hellscape"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart063",
+    "word": "Alacrity",
+    "banglaMeaning": "তৎপরতা",
+    "example": "She accepted the job with alacrity.",
+    "synonyms": ["Eagerness", "Promptness", "Briskness"],
+    "antonyms": ["Reluctance", "Apathy", "Sluggishness"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart064",
+    "word": "Catalyst",
+    "banglaMeaning": "অনুঘটক",
+    "example": "The new policy acted as a catalyst for change.",
+    "synonyms": ["Stimulus", "Spark", "Impetus"],
+    "antonyms": ["Inhibitor", "Deterrent", "Obstacle"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart065",
+    "word": "Ebullient",
+    "banglaMeaning": "উচ্ছ্বসিত",
+    "example": "His ebullient mood cheered everyone up.",
+    "synonyms": ["Enthusiastic", "Exuberant", "Vivacious"],
+    "antonyms": ["Gloomy", "Melancholic", "Subdued"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart066",
+    "word": "Effusion",
+    "banglaMeaning": "উচ্ছ্বাস",
+    "example": "The effusion of praise embarrassed the winner.",
+    "synonyms": ["Outpouring", "Gush", "Flood"],
+    "antonyms": ["Restraint", "Reserve", "Suppression"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart067",
+    "word": "Exult",
+    "banglaMeaning": "উল্লাস করা",
+    "example": "The fans exulted after the team’s victory.",
+    "synonyms": ["Rejoice", "Jubilate", "Celebrate"],
+    "antonyms": ["Mourn", "Grieve", "Lament"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart068",
+    "word": "Expedite",
+    "banglaMeaning": "ত্বরান্বিত করা",
+    "example": "Please expedite the delivery of the package.",
+    "synonyms": ["Hasten", "Accelerate", "Speed up"],
+    "antonyms": ["Delay", "Impede", "Hinder"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart069",
+    "word": "Fervor",
+    "banglaMeaning": "উদ্দীপনা",
+    "example": "She spoke with great fervor about her cause.",
+    "synonyms": ["Passion", "Ardour", "Zeal"],
+    "antonyms": ["Apathy", "Indifference", "Coolness"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart070",
+    "word": "Frenetic",
+    "banglaMeaning": "উন্মত্ত",
+    "example": "The frenetic pace of city life exhausted him.",
+    "synonyms": ["Frantic", "Hectic", "Wild"],
+    "antonyms": ["Calm", "Leisurely", "Tranquil"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart071",
+    "word": "Impetuous",
+    "banglaMeaning": "অস্থির/তাড়াহুড়ো",
+    "example": "His impetuous decision caused regret later.",
+    "synonyms": ["Rash", "Impulsive", "Hasty"],
+    "antonyms": ["Cautious", "Prudent", "Deliberate"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart072",
+    "word": "Incandescent",
+    "banglaMeaning": "উজ্জ্বল",
+    "example": "Her incandescent performance won the award.",
+    "synonyms": ["Brilliant", "Radiant", "Luminous"],
+    "antonyms": ["Dull", "Dim", "Drab"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart073",
+    "word": "Kinetic",
+    "banglaMeaning": "গতিশীল",
+    "example": "The kinetic energy of the car increased on the highway.",
+    "synonyms": ["Dynamic", "Active", "Energetic"],
+    "antonyms": ["Static", "Stationary", "Dormant"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart074",
+    "word": "Precipitate",
+    "banglaMeaning": "ত্বরান্বিত",
+    "example": "The rain will precipitate the harvest.",
+    "synonyms": ["Hasten", "Trigger", "Accelerate"],
+    "antonyms": ["Delay", "Retard", "Postpone"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart075",
+    "word": "Precipitous",
+    "banglaMeaning": "খাড়া/হঠাৎ",
+    "example": "The precipitous drop in sales worried the company.",
+    "synonyms": ["Steep", "Abrupt", "Sheer"],
+    "antonyms": ["Gradual", "Gentle", "Slow"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart076",
+    "word": "Renaissance",
+    "banglaMeaning": "নবজাগরণ",
+    "example": "The city is experiencing a cultural renaissance.",
+    "synonyms": ["Rebirth", "Revival", "Renewal"],
+    "antonyms": ["Decline", "Decay", "Stagnation"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart077",
+    "word": "Robust",
+    "banglaMeaning": "শক্তিশালী",
+    "example": "The robust economy grew by 7% this year.",
+    "synonyms": ["Strong", "Vigorous", "Sturdy"],
+    "antonyms": ["Weak", "Fragile", "Frail"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart078",
+    "word": "Scintillate",
+    "banglaMeaning": "ঝলমল করা",
+    "example": "Her eyes scintillate with joy.",
+    "synonyms": ["Sparkle", "Gleam", "Glisten"],
+    "antonyms": ["Dull", "Dim", "Fade"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart079",
+    "word": "Vehement",
+    "banglaMeaning": "তীব্র",
+    "example": "He gave a vehement denial of the accusation.",
+    "synonyms": ["Fierce", "Passionate", "Ardent"],
+    "antonyms": ["Mild", "Half-hearted", "Lukewarm"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart080",
+    "word": "Volatile",
+    "banglaMeaning": "পরিবর্তনশীল",
+    "example": "The stock market is very volatile and prices change every hour.",
+    "synonyms": ["Unstable", "Erratic", "Unpredictable"],
+    "antonyms": ["Stable", "Steady", "Constant"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart081",
+    "word": "Zealous",
+    "banglaMeaning": "উদ্দীপ্ত/নিবেদিতপ্রাণ",
+    "example": "The zealous volunteer worked day and night for the flood victims.",
+    "synonyms": ["Passionate", "Fervent", "Ardent"],
+    "antonyms": ["Apathetic", "Indifferent", "Lukewarm"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart082",
+    "word": "Alloy",
+    "banglaMeaning": "মিশ্র ধাতু",
+    "example": "Brass is an alloy of copper and zinc.",
+    "synonyms": ["Mixture", "Blend", "Amalgam"],
+    "antonyms": ["Pure metal", "Element", "Purity"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart083",
+    "word": "Comprise",
+    "banglaMeaning": "গঠিত হওয়া",
+    "example": "The team comprises ten expert players.",
+    "synonyms": ["Consist of", "Include", "Contain"],
+    "antonyms": ["Exclude", "Omit", "Lack"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart084",
+    "word": "Compose",
+    "banglaMeaning": "তৈরি করা",
+    "example": "The committee is composed of senior professors.",
+    "synonyms": ["Form", "Constitute", "Make up"],
+    "antonyms": ["Disband", "Dissolve", "Break up"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart085",
+    "word": "Constitute",
+    "banglaMeaning": "গঠন করা",
+    "example": "These rules constitute the new policy.",
+    "synonyms": ["Make up", "Form", "Establish"],
+    "antonyms": ["Dissolve", "Abolish", "Destroy"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart086",
+    "word": "Eclectic",
+    "banglaMeaning": "সারগ্রাহী",
+    "example": "She has an eclectic taste in music from classical to pop.",
+    "synonyms": ["Diverse", "Varied", "Broad"],
+    "antonyms": ["Narrow", "Limited", "Uniform"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart087",
+    "word": "Implement",
+    "banglaMeaning": "বাস্তবায়ন করা",
+    "example": "The government will implement the new education plan next year.",
+    "synonyms": ["Execute", "Enforce", "Carry out"],
+    "antonyms": ["Abandon", "Cancel", "Neglect"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart088",
+    "word": "Malleable",
+    "banglaMeaning": "নমনীয়",
+    "example": "Gold is highly malleable and can be shaped easily.",
+    "synonyms": ["Flexible", "Pliable", "Adaptable"],
+    "antonyms": ["Rigid", "Inflexible", "Stiff"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart089",
+    "word": "Protract",
+    "banglaMeaning": "দীর্ঘায়িত করা",
+    "example": "The lawyer tried to protract the court case.",
+    "synonyms": ["Prolong", "Extend", "Lengthen"],
+    "antonyms": ["Shorten", "Curtail", "Abbreviate"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart090",
+    "word": "Surrogate",
+    "banglaMeaning": "প্রতিনিধি",
+    "example": "She acted as a surrogate mother for her sister.",
+    "synonyms": ["Substitute", "Deputy", "Replacement"],
+    "antonyms": ["Original", "Principal", "Actual"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart091",
+    "word": "Solvent",
+    "banglaMeaning": "দ্রাবক",
+    "example": "Water is the universal solvent that dissolves many substances.",
+    "synonyms": ["Dissolver", "Medium", "Liquefier"],
+    "antonyms": ["Insoluble", "Precipitant", "Solid"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart092",
+    "word": "Aloof",
+    "banglaMeaning": "একাকী",
+    "example": "He remained aloof from the group discussion.",
+    "synonyms": ["Detached", "Distant", "Reserved"],
+    "antonyms": ["Friendly", "Sociable", "Approachable"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart093",
+    "word": "Apathy",
+    "banglaMeaning": " উদাসীনতা",
+    "example": "Public apathy towards politics is increasing.",
+    "synonyms": ["Indifference", "Unconcern", "Detachment"],
+    "antonyms": ["Enthusiasm", "Passion", "Eagerness"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart094",
+    "word": "Aesthetic",
+    "banglaMeaning": "নন্দনতাত্ত্বিক",
+    "example": "She has a strong aesthetic sense for art and design.",
+    "synonyms": ["Artistic", "Taste-based", "Visual"],
+    "antonyms": ["Practical", "Utilitarian", "Unartistic"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart095",
+    "word": "Complacent",
+    "banglaMeaning": "আত্মতুষ্ট",
+    "example": "After one success he became complacent.",
+    "synonyms": ["Self-satisfied", "Smug", "Content"],
+    "antonyms": ["Ambitious", "Dissatisfied", "Driven"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart096",
+    "word": "Condescend",
+    "banglaMeaning": "দয়া দেখানো",
+    "example": "He condescended to speak to the junior staff.",
+    "synonyms": ["Patronize", "Deign", "Stoop"],
+    "antonyms": ["Respect", "Esteem", "Honor"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart097",
+    "word": "Diffident",
+    "banglaMeaning": "লাজুক",
+    "example": "The diffident student rarely spoke in class.",
+    "synonyms": ["Shy", "Timid", "Reserved"],
+    "antonyms": ["Confident", "Bold", "Assertive"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart098",
+    "word": "Disinterested",
+    "banglaMeaning": "নিরপেক্ষ",
+    "example": "The judge remained disinterested and fair.",
+    "synonyms": ["Unbiased", "Impartial", "Objective"],
+    "antonyms": ["Interested", "Biased", "Partial"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart099",
+    "word": "Disparate",
+    "banglaMeaning": "ভিন্ন",
+    "example": "The two ideas were completely disparate.",
+    "synonyms": ["Dissimilar", "Distinct", "Divergent"],
+    "antonyms": ["Similar", "Alike", "Comparable"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart100",
+    "word": "Extrovert",
+    "banglaMeaning": "বহির্মুখী",
+    "example": "Being an extrovert, she loves meeting new people.",
+    "synonyms": ["Outgoing", "Sociable", "Gregarious"],
+    "antonyms": ["Introvert", "Reclusive", "Withdrawn"],
+    "level": 2
+  },
+  {
+    "id": "wordsmart101",
+    "word": "Indifferent",
+    "banglaMeaning": "উদাসীন",
+    "example": "He was indifferent to the criticism.",
+    "synonyms": ["Unconcerned", "Apathetic", "Detached"],
+    "antonyms": ["Concerned", "Attentive", "Eager"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart102",
+    "word": "Indolent",
+    "banglaMeaning": "অলস",
+    "example": "The indolent boy never finished his homework.",
+    "synonyms": ["Lazy", "Slothful", "Idle"],
+    "antonyms": ["Diligent", "Industrious", "Hardworking"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart103",
+    "word": "Inert",
+    "banglaMeaning": "নিষ্ক্রিয়",
+    "example": "The inert gas does not react with other elements.",
+    "synonyms": ["Inactive", "Dormant", "Motionless"],
+    "antonyms": ["Active", "Reactive", "Energetic"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart104",
+    "word": "Lethargy",
+    "banglaMeaning": "অসাড়তা",
+    "example": "Summer heat causes lethargy in most people.",
+    "synonyms": ["Sluggishness", "Lethargic state", "Drowsiness"],
+    "antonyms": ["Energy", "Vigor", "Liveliness"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart105",
+    "word": "Nominal",
+    "banglaMeaning": "নামমাত্র",
+    "example": "He is only the nominal head.",
+    "synonyms": ["Token", "Titular", "Symbolic"],
+    "antonyms": ["Actual", "Real", "Substantial"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart106",
+    "word": "Perfunctory",
+    "banglaMeaning": "যান্ত্রিক",
+    "example": "He gave a perfunctory reply.",
+    "synonyms": ["Routine", "Mechanical", "Superficial"],
+    "antonyms": ["Enthusiastic", "Thorough", "Careful"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart107",
+    "word": "Parochial",
+    "banglaMeaning": "সংকীর্ণ",
+    "example": "His parochial views limit his understanding.",
+    "synonyms": ["Narrow-minded", "Provincial", "Local"],
+    "antonyms": ["Broad-minded", "Cosmopolitan", "Universal"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart108",
+    "word": "Philistine",
+    "banglaMeaning": "সংস্কৃতিহীন",
+    "example": "The philistine boss hated modern art.",
+    "synonyms": ["Uncultured", "Unrefined", "Materialistic"],
+    "antonyms": ["Cultured", "Refined", "Artistic"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart109",
+    "word": "Reclusive",
+    "banglaMeaning": "একাকী",
+    "example": "The reclusive writer avoided public events.",
+    "synonyms": ["Solitary", "Secluded", "Hermitic"],
+    "antonyms": ["Sociable", "Outgoing", "Gregarious"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart110",
+    "word": "Sloth",
+    "banglaMeaning": "আলস্য",
+    "example": "His sloth prevented him from completing tasks.",
+    "synonyms": ["Laziness", "Idleness", "Indolence"],
+    "antonyms": ["Industriousness", "Diligence", "Activity"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart111",
+    "word": "Stoic",
+    "banglaMeaning": "নির্লিপ্ত",
+    "example": "She remained stoic despite the bad news.",
+    "synonyms": ["Unemotional", "Impassive", "Composed"],
+    "antonyms": ["Emotional", "Expressive", "Demonstrative"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart112",
+    "word": "Superficial",
+    "banglaMeaning": "উপরিভাগীয়",
+    "example": "His knowledge is superficial.",
+    "synonyms": ["Shallow", "Surface-level", "Cursory"],
+    "antonyms": ["Deep", "Profound", "Thorough"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart113",
+    "word": "Torpor",
+    "banglaMeaning": "অসাড়তা",
+    "example": "The afternoon filled him with torpor.",
+    "synonyms": ["Lethargy", "Sluggishness", "Stupor"],
+    "antonyms": ["Vitality", "Energy", "Alertness"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart114",
+    "word": "Ambience",
+    "banglaMeaning": "পরিবেশ",
+    "example": "The candlelight created a romantic ambience.",
+    "synonyms": ["Atmosphere", "Mood", "Setting"],
+    "antonyms": ["Chaos", "Discord", "Dissonance"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart115",
+    "word": "Bastion",
+    "banglaMeaning": "দুর্গ",
+    "example": "The fort was the last bastion of the kingdom.",
+    "synonyms": ["Stronghold", "Fortress", "Bulwark"],
+    "antonyms": ["Weak point", "Vulnerability", "Breach"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart116",
+    "word": "Chasm",
+    "banglaMeaning": "গহ্বর",
+    "example": "A deep chasm divided the groups.",
+    "synonyms": ["Gap", "Abyss", "Rift"],
+    "antonyms": ["Bridge", "Link", "Connection"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart117",
+    "word": "Contiguous",
+    "banglaMeaning": "সংলগ্ন",
+    "example": "The houses are contiguous.",
+    "synonyms": ["Adjacent", "Adjoining", "Bordering"],
+    "antonyms": ["Separated", "Distant", "Disconnected"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart118",
+    "word": "Distend",
+    "banglaMeaning": "ফুলে ওঠা",
+    "example": "The balloon began to distend.",
+    "synonyms": ["Expand", "Swell", "Inflate"],
+    "antonyms": ["Contract", "Shrink", "Deflate"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart119",
+    "word": "Encroach",
+    "banglaMeaning": "অনধিকার প্রবেশ",
+    "example": "The factory encroached on forest land.",
+    "synonyms": ["Intrude", "Infringe", "Trespass"],
+    "antonyms": ["Respect boundary", "Withdraw", "Retreat"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart120",
+    "word": "Fetter",
+    "banglaMeaning": "বাঁধা",
+    "example": "Poverty can fetter dreams.",
+    "synonyms": ["Restrict", "Shackle", "Restrain"],
+    "antonyms": ["Free", "Liberate", "Unchain"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart121",
+    "word": "Hindrance",
+    "banglaMeaning": "বাধা",
+    "example": "Lack of money was a hindrance.",
+    "synonyms": ["Obstacle", "Impediment", "Barrier"],
+    "antonyms": ["Help", "Aid", "Assistance"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart122",
+    "word": "Impervious",
+    "banglaMeaning": "অভেদ্য",
+    "example": "The roof is impervious to rain.",
+    "synonyms": ["Impermeable", "Penetration-proof", "Resistant"],
+    "antonyms": ["Permeable", "Vulnerable", "Susceptible"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart123",
+    "word": "Juxtapose",
+    "banglaMeaning": "পাশাপাশি রাখা",
+    "example": "The designer juxtaposed styles.",
+    "synonyms": ["Place side by side", "Contrast", "Collocate"],
+    "antonyms": ["Separate", "Isolate", "Divide"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart124",
+    "word": "Microcosm",
+    "banglaMeaning": "ক্ষুদ্র প্রতিরূপ",
+    "example": "The school is a microcosm of society.",
+    "synonyms": ["Miniature", "Micro-world", "Epitome"],
+    "antonyms": ["Macrocosm", "Universe", "Whole"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart125",
+    "word": "Periphery",
+    "banglaMeaning": "প্রান্ত",
+    "example": "The factory is on the periphery.",
+    "synonyms": ["Edge", "Margin", "Outskirts"],
+    "antonyms": ["Center", "Core", "Interior"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart126",
+    "word": "Permeate",
+    "banglaMeaning": "ছড়িয়ে পড়া",
+    "example": "The smell permeated the office.",
+    "synonyms": ["Spread", "Penetrate", "Diffuse"],
+    "antonyms": ["Contain", "Block", "Repel"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart127",
+    "word": "Pervade",
+    "banglaMeaning": "ছড়িয়ে পড়া",
+    "example": "Fear pervaded the village.",
+    "synonyms": ["Spread", "Permeate", "Fill"],
+    "antonyms": ["Confine", "Withdraw", "Subside"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart128",
+    "word": "Proximity",
+    "banglaMeaning": "নিকটতা",
+    "example": "The house is in proximity to the market.",
+    "synonyms": ["Nearness", "Closeness", "Vicinity"],
+    "antonyms": ["Distance", "Remoteness", "Farness"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart129",
+    "word": "Reverberate",
+    "banglaMeaning": "প্রতিধ্বনি হওয়া",
+    "example": "The sound reverberated in the hall.",
+    "synonyms": ["Echo", "Resound", "Ring"],
+    "antonyms": ["Fade", "Muffle", "Dampen"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart130",
+    "word": "Tangential",
+    "banglaMeaning": "অপ্রাসঙ্গিক",
+    "example": "His comment was tangential.",
+    "synonyms": ["Peripheral", "Incidental", "Digressive"],
+    "antonyms": ["Central", "Relevant", "Core"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart131",
+    "word": "Ubiquitous",
+    "banglaMeaning": "সর্বত্র",
+    "example": "Phones are ubiquitous now.",
+    "synonyms": ["Everywhere", "Omnipresent", "Pervasive"],
+    "antonyms": ["Rare", "Scarce", "Absent"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart132",
+    "word": "Analogy",
+    "banglaMeaning": "তুলনা",
+    "example": "The teacher used an analogy.",
+    "synonyms": ["Comparison", "Parallel", "Similarity"],
+    "antonyms": ["Difference", "Contrast", "Dissimilarity"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart133",
+    "word": "Archetype",
+    "banglaMeaning": "আদিরূপ",
+    "example": "Superman is the archetype.",
+    "synonyms": ["Prototype", "Model", "Original"],
+    "antonyms": ["Exception", "Anomaly", "Copy"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart134",
+    "word": "Corollary",
+    "banglaMeaning": "ফলাফল",
+    "example": "A corollary of hard work is success.",
+    "synonyms": ["Consequence", "Result", "Outcome"],
+    "antonyms": ["Cause", "Origin", "Source"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart135",
+    "word": "Emulate",
+    "banglaMeaning": "অনুকরণ",
+    "example": "Players emulate stars.",
+    "synonyms": ["Imitate", "Follow", "Mimic"],
+    "antonyms": ["Ignore", "Shun", "Diverge"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart136",
+    "word": "Exemplify",
+    "banglaMeaning": "উদাহরণ দেওয়া",
+    "example": "His life exemplifies courage.",
+    "synonyms": ["Illustrate", "Demonstrate", "Typify"],
+    "antonyms": ["Contradict", "Obscure", "Distort"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart137",
+    "word": "Forebear",
+    "banglaMeaning": "পূর্বপুরুষ",
+    "example": "Our forebears fought for independence.",
+    "synonyms": ["Ancestor", "Forefather", "Predecessor"],
+    "antonyms": ["Descendant", "Successor", "Heir"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart138",
+    "word": "Legacy",
+    "banglaMeaning": "উত্তরাধিকার",
+    "example": "They left a legacy.",
+    "synonyms": ["Heritage", "Bequest", "Tradition"],
+    "antonyms": ["Forgetfulness", "Oblivion", "Loss"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart139",
+    "word": "Paradigm",
+    "banglaMeaning": "আদর্শ মডেল",
+    "example": "Einstein’s theory is a paradigm.",
+    "synonyms": ["Model", "Pattern", "Framework"],
+    "antonyms": ["Outdated", "Anomaly", "Deviation"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart140",
+    "word": "Pivotal",
+    "banglaMeaning": "গুরুত্বপূর্ণ",
+    "example": "His role was pivotal.",
+    "synonyms": ["Crucial", "Central", "Vital"],
+    "antonyms": ["Minor", "Trivial", "Unimportant"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart141",
+    "word": "Ramification",
+    "banglaMeaning": "পরিণাম",
+    "example": "The decision had ramifications.",
+    "synonyms": ["Consequence", "Implication", "Repercussion"],
+    "antonyms": ["Cause", "Origin", "Source"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart142",
+    "word": "Repercussion",
+    "banglaMeaning": "প্রতিক্রিয়া",
+    "example": "The law had repercussions.",
+    "synonyms": ["Effect", "Consequence", "Aftermath"],
+    "antonyms": ["Cause", "Origin", "Source"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart143",
+    "word": "Tantamount",
+    "banglaMeaning": "সমতুল্য",
+    "example": "His silence was tantamount to agreement.",
+    "synonyms": ["Equivalent", "Equal", "Identical"],
+    "antonyms": ["Different", "Unequal", "Contrary"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart144",
+    "word": "Touchstone",
+    "banglaMeaning": "মানদণ্ড",
+    "example": "Honesty is the touchstone.",
+    "synonyms": ["Standard", "Criterion", "Benchmark"],
+    "antonyms": ["Irrelevant", "Flaw", "Exception"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart145",
+    "word": "Vestige",
+    "banglaMeaning": "চিহ্ন",
+    "example": "Only vestiges remain.",
+    "synonyms": ["Trace", "Remnant", "Surviving sign"],
+    "antonyms": ["Complete", "Whole", "Abundance"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart146",
+    "word": "Vicarious",
+    "banglaMeaning": "পরোক্ষ",
+    "example": "She felt vicarious joy.",
+    "synonyms": ["Indirect", "Secondhand", "Surrogate"],
+    "antonyms": ["Direct", "Firsthand", "Personal"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart147",
+    "word": "Antithesis",
+    "banglaMeaning": "বিপরীত",
+    "example": "Love is the antithesis of hate.",
+    "synonyms": ["Opposite", "Contrast", "Converse"],
+    "antonyms": ["Similarity", "Equivalent", "Match"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart148",
+    "word": "Dialectical",
+    "banglaMeaning": "তর্কমূলক",
+    "example": "The dialectical debate continued.",
+    "synonyms": ["Argumentative", "Logical", "Debative"],
+    "antonyms": ["Agreeable", "Harmonious", "Unquestioning"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart149",
+    "word": "Dissonant",
+    "banglaMeaning": "বেসুরো",
+    "example": "The dissonant sound disturbed.",
+    "synonyms": ["Discordant", "Harsh", "Clashing"],
+    "antonyms": ["Harmonious", "Melodious", "Concordant"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart150",
+    "word": "Foment",
+    "banglaMeaning": "উস্কানি দেওয়া",
+    "example": "He fomented rebellion.",
+    "synonyms": ["Incite", "Instigate", "Provoke"],
+    "antonyms": ["Calm", "Pacify", "Quell"],
+    "level": 3
+  },
+  {
+    "id": "wordsmart151",
+    "word": "Insurgent",
+    "banglaMeaning": "বিদ্রোহী",
+    "example": "The insurgents attacked.",
+    "synonyms": ["Rebel", "Insurer of revolt", "Mutineer"],
+    "antonyms": ["Loyalist", "Supporter", "Conformist"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart152",
+    "word": "Ironic",
+    "banglaMeaning": "বিদ্রূপাত্মক",
+    "example": "It is ironic that he failed.",
+    "synonyms": ["Paradoxical", "Sardonic", "Incongruous"],
+    "antonyms": ["Straightforward", "Literal", "Expected"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart153",
+    "word": "Paradox",
+    "banglaMeaning": "বিরোধাভাস",
+    "example": "Less is more is a paradox.",
+    "synonyms": ["Contradiction", "Anomaly", "Enigma"],
+    "antonyms": ["Consistency", "Logic", "Certainty"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart154",
+    "word": "Polarize",
+    "banglaMeaning": "বিভক্ত করা",
+    "example": "The issue polarized people.",
+    "synonyms": ["Divide", "Split", "Separate"],
+    "antonyms": ["Unite", "Reconcile", "Merge"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart155",
+    "word": "Rebut",
+    "banglaMeaning": "খণ্ডন করা",
+    "example": "He rebutted the claim.",
+    "synonyms": ["Refute", "Counter", "Disprove"],
+    "antonyms": ["Accept", "Confirm", "Validate"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart156",
+    "word": "Refute",
+    "banglaMeaning": "মিথ্যা প্রমাণ করা",
+    "example": "Scientists refuted it.",
+    "synonyms": ["Disprove", "Rebut", "Falsify"],
+    "antonyms": ["Prove", "Verify", "Confirm"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart157",
+    "word": "Subversive",
+    "banglaMeaning": "ধ্বংসাত্মক",
+    "example": "Subversive acts were stopped.",
+    "synonyms": ["Destabilizing", "Insurgent", "Disruptive"],
+    "antonyms": ["Loyal", "Constructive", "Obedient"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart158",
+    "word": "Transgress",
+    "banglaMeaning": "লঙ্ঘন করা",
+    "example": "Do not transgress rules.",
+    "synonyms": ["Violate", "Breach", "Infringe"],
+    "antonyms": ["Obey", "Comply", "Follow"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart159",
+    "word": "Aphorism",
+    "banglaMeaning": "প্রবাদ",
+    "example": "It is a famous aphorism.",
+    "synonyms": ["Maxim", "Adage", "Epigram"],
+    "antonyms": ["Lengthy speech", "Rambling", "Disquisition"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart160",
+    "word": "Axiom",
+    "banglaMeaning": "স্বতঃসিদ্ধ",
+    "example": "It is an axiom.",
+    "synonyms": ["Truth", "Postulate", "Truism"],
+    "antonyms": ["Fallacy", "Paradox", "Absurdity"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart161",
+    "word": "Cliche",
+    "banglaMeaning": "মামুলি কথা",
+    "example": "It is a cliché.",
+    "synonyms": ["Overused", "Banal phrase", "Platitude"],
+    "antonyms": ["Original", "Fresh", "Novel"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart162",
+    "word": "Banal",
+    "banglaMeaning": "তুচ্ছ",
+    "example": "The talk was banal.",
+    "synonyms": ["Trivial", "Hackneyed", "Commonplace"],
+    "antonyms": ["Interesting", "Original", "Profound"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart163",
+    "word": "Hackneyed",
+    "banglaMeaning": "বহুল ব্যবহৃত",
+    "example": "The plot was hackneyed.",
+    "synonyms": ["Overused", "Trite", "Banal"],
+    "antonyms": ["Fresh", "Original", "Innovative"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart164",
+    "word": "Insipid",
+    "banglaMeaning": "নীরস",
+    "example": "The speech was insipid.",
+    "synonyms": ["Dull", "Bland", "Tasteless"],
+    "antonyms": ["Lively", "Spirited", "Engaging"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart165",
+    "word": "Mundane",
+    "banglaMeaning": "সাধারণ",
+    "example": "His job is mundane.",
+    "synonyms": ["Ordinary", "Everyday", "Routine"],
+    "antonyms": ["Exciting", "Extraordinary", "Remarkable"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart166",
+    "word": "Platitude",
+    "banglaMeaning": "সাধারণ কথা",
+    "example": "The speech had platitudes.",
+    "synonyms": ["Cliché", "Banal remark", "Truism"],
+    "antonyms": ["Profound", "Insightful", "Original"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart167",
+    "word": "Redundant",
+    "banglaMeaning": "অপ্রয়োজনীয়",
+    "example": "The word is redundant.",
+    "synonyms": ["Repetitive", "Superfluous", "Unnecessary"],
+    "antonyms": ["Necessary", "Essential", "Concise"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart168",
+    "word": "Rudimentary",
+    "banglaMeaning": "প্রাথমিক",
+    "example": "He has rudimentary knowledge.",
+    "synonyms": ["Basic", "Elementary", "Fundamental"],
+    "antonyms": ["Advanced", "Sophisticated", "Complex"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart169",
+    "word": "Apocalypse",
+    "banglaMeaning": "মহাপ্রলয়",
+    "example": "The film showed apocalypse.",
+    "synonyms": ["Catastrophe", "Disaster", "Doomsday"],
+    "antonyms": ["Creation", "Renewal", "Salvation"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart170",
+    "word": "Bane",
+    "banglaMeaning": "অভিশাপ",
+    "example": "Traffic is a bane.",
+    "synonyms": ["Curse", "Scourge", "Affliction"],
+    "antonyms": ["Blessing", "Boon", "Advantage"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart171",
+    "word": "Blight",
+    "banglaMeaning": "নষ্ট করা",
+    "example": "Disease blighted crops.",
+    "synonyms": ["Ruin", "Spoil", "Afflict"],
+    "antonyms": ["Improve", "Flourish", "Nurture"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart172",
+    "word": "Coup",
+    "banglaMeaning": "অভ্যুত্থান",
+    "example": "The general led a coup.",
+    "synonyms": ["Overthrow", "Takeover", "Putsch"],
+    "antonyms": ["Election", "Peaceful transition", "Restoration"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart173",
+    "word": "Daunt",
+    "banglaMeaning": "নিরুৎসাহিত করা",
+    "example": "Nothing could daunt him.",
+    "synonyms": ["Discourage", "Intimidate", "Dismay"],
+    "antonyms": ["Encourage", "Embolden", "Inspire"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart174",
+    "word": "Debilitate",
+    "banglaMeaning": "দুর্বল করা",
+    "example": "Illness debilitated him.",
+    "synonyms": ["Weaken", "Enfeeble", "Drain"],
+    "antonyms": ["Strengthen", "Fortify", "Energize"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart175",
+    "word": "Enervate",
+    "banglaMeaning": "শক্তিহীন করা",
+    "example": "Heat enervated all.",
+    "synonyms": ["Exhaust", "Debilitate", "Sap"],
+    "antonyms": ["Energize", "Invigorate", "Revitalize"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart176",
+    "word": "Onerous",
+    "banglaMeaning": "কষ্টকর",
+    "example": "The task was onerous.",
+    "synonyms": ["Burdensome", "Arduous", "Taxing"],
+    "antonyms": ["Easy", "Effortless", "Light"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart177",
+    "word": "Ponderous",
+    "banglaMeaning": "ভারী",
+    "example": "The book was ponderous.",
+    "synonyms": ["Heavy", "Labored", "Clumsy"],
+    "antonyms": ["Light", "Nimble", "Brisk"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart178",
+    "word": "Proscribe",
+    "banglaMeaning": "নিষিদ্ধ করা",
+    "example": "The drug was proscribed.",
+    "synonyms": ["Ban", "Forbid", "Prohibit"],
+    "antonyms": ["Allow", "Permit", "Sanction"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart179",
+    "word": "Stymie",
+    "banglaMeaning": "বাধা দেওয়া",
+    "example": "Rain stymied plans.",
+    "synonyms": ["Hinder", "Obstruct", "Thwart"],
+    "antonyms": ["Help", "Facilitate", "Assist"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart180",
+    "word": "Appease",
+    "banglaMeaning": "শান্ত করা",
+    "example": "The manager tried to appease the angry customer.",
+    "synonyms": ["Pacify", "Placate", "Mollify"],
+    "antonyms": ["Provoke", "Enrage", "Aggravate"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart181",
+    "word": "Cajole",
+    "banglaMeaning": "মিষ্টি কথায় রাজি করানো",
+    "example": "She cajoled her father into buying the dress.",
+    "synonyms": ["Coax", "Wheedle", "Persuade"],
+    "antonyms": ["Force", "Coerce", "Bulldoze"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart182",
+    "word": "Deprecate",
+    "banglaMeaning": "নিন্দা করা",
+    "example": "He deprecated the use of violence.",
+    "synonyms": ["Disapprove", "Condemn", "Deplore"],
+    "antonyms": ["Approve", "Praise", "Endorse"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart183",
+    "word": "Equanimity",
+    "banglaMeaning": "মনের স্থিরতা",
+    "example": "She faced the crisis with equanimity.",
+    "synonyms": ["Calmness", "Composure", "Serenity"],
+    "antonyms": ["Agitation", "Anxiety", "Panic"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart184",
+    "word": "Ethereal",
+    "banglaMeaning": "সূক্ষ্ম/অলৌকিক",
+    "example": "The ethereal music filled the hall.",
+    "synonyms": ["Delicate", "Otherworldly", "Celestial"],
+    "antonyms": ["Heavy", "Earthly", "Mundane"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart185",
+    "word": "Gravity",
+    "banglaMeaning": "গাম্ভীর্য",
+    "example": "The gravity of the situation was clear.",
+    "synonyms": ["Seriousness", "Solemnity", "Weight"],
+    "antonyms": ["Frivolity", "Lightness", "Triviality"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart186",
+    "word": "Mediate",
+    "banglaMeaning": "মধ্যস্থতা করা",
+    "example": "The UN tried to mediate between nations.",
+    "synonyms": ["Arbitrate", "Intervene", "Reconcile"],
+    "antonyms": ["Aggravate", "Instigate", "Polarize"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart187",
+    "word": "Pacify",
+    "banglaMeaning": "শান্ত করা",
+    "example": "The mother pacified the crying child.",
+    "synonyms": ["Calm", "Appease", "Soothe"],
+    "antonyms": ["Agitate", "Provoke", "Inflame"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart188",
+    "word": "Placate",
+    "banglaMeaning": "শান্ত করা",
+    "example": "He placated his boss with an apology.",
+    "synonyms": ["Appease", "Pacify", "Conciliate"],
+    "antonyms": ["Anger", "Antagonize", "Provoke"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart189",
+    "word": "Pensive",
+    "banglaMeaning": "চিন্তাশীল",
+    "example": "She looked pensive by the sea.",
+    "synonyms": ["Thoughtful", "Reflective", "Contemplative"],
+    "antonyms": ["Carefree", "Thoughtless", "Lighthearted"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart190",
+    "word": "Sobriety",
+    "banglaMeaning": "সংযম/গাম্ভীর্য",
+    "example": "He spoke with sobriety.",
+    "synonyms": ["Seriousness", "Restraint", "Moderation"],
+    "antonyms": ["Frivolity", "Excess", "Intemperance"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart191",
+    "word": "Soporific",
+    "banglaMeaning": "ঘুমপাড়ানি",
+    "example": "The lecture was soporific.",
+    "synonyms": ["Sleep-inducing", "Drowsy", "Sedative"],
+    "antonyms": ["Stimulating", "Awakening", "Energizing"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart192",
+    "word": "Apprehensive",
+    "banglaMeaning": "শঙ্কিত",
+    "example": "She felt apprehensive before the exam.",
+    "synonyms": ["Anxious", "Uneasy", "Fearful"],
+    "antonyms": ["Confident", "Calm", "Assured"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart193",
+    "word": "Contingent",
+    "banglaMeaning": "নির্ভরশীল",
+    "example": "The offer is contingent on your result.",
+    "synonyms": ["Dependent", "Conditional", "Reliant"],
+    "antonyms": ["Independent", "Unconditional", "Autonomous"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart194",
+    "word": "Fortuitous",
+    "banglaMeaning": "আকস্মিক সৌভাগ্যপূর্ণ",
+    "example": "Their meeting was fortuitous.",
+    "synonyms": ["Lucky", "Serendipitous", "Fortunate"],
+    "antonyms": ["Unlucky", "Unfortunate", "Planned"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart195",
+    "word": "Fatalist",
+    "banglaMeaning": "ভাগ্যবাদী",
+    "example": "He is a fatalist.",
+    "synonyms": ["Pessimist", "Determinist", "Resigned"],
+    "antonyms": ["Optimist", "Voluntarist", "Hopeful"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart196",
+    "word": "Imminent",
+    "banglaMeaning": "আসন্ন",
+    "example": "Rain is imminent.",
+    "synonyms": ["Impending", "Approaching", "Forthcoming"],
+    "antonyms": ["Distant", "Remote", "Unlikely"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart197",
+    "word": "Portent",
+    "banglaMeaning": "পূর্বাভাস",
+    "example": "Dark clouds were a portent.",
+    "synonyms": ["Omen", "Presage", "Harbinger"],
+    "antonyms": ["Ordinary sign", "Coincidence", "Aftermath"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart198",
+    "word": "Portentous",
+    "banglaMeaning": "অশুভ/গুরুত্বপূর্ণ",
+    "example": "The news was portentous.",
+    "synonyms": ["Ominous", "Fateful", "Momentous"],
+    "antonyms": ["Insignificant", "Trivial", "Auspicous"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart199",
+    "word": "Tentative",
+    "banglaMeaning": "অনিশ্চিত",
+    "example": "He gave a tentative answer.",
+    "synonyms": ["Hesitant", "Provisional", "Uncertain"],
+    "antonyms": ["Definite", "Certain", "Firm"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart200",
+    "word": "Tenuous",
+    "banglaMeaning": "দুর্বল/ক্ষীণ",
+    "example": "Their bond is tenuous.",
+    "synonyms": ["Weak", "Fragile", "Fluffy"],
+    "antonyms": ["Strong", "Solid", "Firm"],
+    "level": 4
+  },
+  {
+    "id": "wordsmart201",
+    "word": "Trepidation",
+    "banglaMeaning": "শঙ্কা",
+    "example": "She waited with trepidation.",
+    "synonyms": ["Fear", "Apprehension", "Dread"],
+    "antonyms": ["Confidence", "Calmness", "Boldness"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart202",
+    "word": "Intrepid",
+    "banglaMeaning": "নির্ভীক",
+    "example": "The intrepid explorer crossed the desert.",
+    "synonyms": ["Fearless", "Dauntless", "Courageous"],
+    "antonyms": ["Cowardly", "Timid", "Fearful"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart203",
+    "word": "Sanguine",
+    "banglaMeaning": "আশাবাদী",
+    "example": "She stayed sanguine.",
+    "synonyms": ["Optimistic", "Hopeful", "Confident"],
+    "antonyms": ["Pessimistic", "Gloomy", "Cynical"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart204",
+    "word": "Serendipity",
+    "banglaMeaning": "আকস্মিক সৌভাগ্য",
+    "example": "It was pure serendipity.",
+    "synonyms": ["Luck", "Fortune", "Chance"],
+    "antonyms": ["Misfortune", "Mischance", "Calamity"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart205",
+    "word": "Transient",
+    "banglaMeaning": "ক্ষণস্থায়ী",
+    "example": "Joy was transient.",
+    "synonyms": ["Temporary", "Fleeting", "Ephemeral"],
+    "antonyms": ["Permanent", "Enduring", "Lasting"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart206",
+    "word": "Transitory",
+    "banglaMeaning": "সাময়িক",
+    "example": "Fame was transitory.",
+    "synonyms": ["Short-lived", "Temporary", "Brief"],
+    "antonyms": ["Lasting", "Permanent", "Perpetual"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart207",
+    "word": "Austere",
+    "banglaMeaning": "কঠোর/সরল",
+    "example": "He lived an austere life.",
+    "synonyms": ["Simple", "Severe", "Ascetic"],
+    "antonyms": ["Luxurious", "Lavish", "Indulgent"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart208",
+    "word": "Ascetic",
+    "banglaMeaning": "তপস্বী",
+    "example": "The ascetic avoided comfort.",
+    "synonyms": ["Self-denying", "Austere", "Abstemious"],
+    "antonyms": ["Hedonistic", "Indulgent", "Self-indulgent"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart209",
+    "word": "Abstinent",
+    "banglaMeaning": "সংযমী",
+    "example": "He remained abstinent.",
+    "synonyms": ["Restrained", "Self-denying", "Abstemious"],
+    "antonyms": ["Indulgent", "Intemperate", "Self-indulgent"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart210",
+    "word": "Conventional",
+    "banglaMeaning": "প্রচলিত",
+    "example": "She follows conventional methods.",
+    "synonyms": ["Traditional", "Orthodox", "Customary"],
+    "antonyms": ["Unconventional", "Innovative", "Unorthodox"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart211",
+    "word": "Doctrinaire",
+    "banglaMeaning": "মতবাদে কঠোর",
+    "example": "His doctrinaire stance failed.",
+    "synonyms": ["Dogmatic", "Rigid", "Inflexible"],
+    "antonyms": ["Flexible", "Pragmatic", "Open-minded"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart212",
+    "word": "Existential",
+    "banglaMeaning": "অস্তিত্ববাদী",
+    "example": "The film is existential.",
+    "synonyms": ["Philosophical", "Existentialist", "Being-related"],
+    "antonyms": ["Practical", "Material", "Trivial"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart213",
+    "word": "Hypothetical",
+    "banglaMeaning": "কাল্পনিক",
+    "example": "It was a hypothetical case.",
+    "synonyms": ["Assumed", "Theoretical", "Speculative"],
+    "antonyms": ["Real", "Actual", "Proven"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart214",
+    "word": "Irrevocable",
+    "banglaMeaning": "অপরিবর্তনীয়",
+    "example": "The decision is irrevocable.",
+    "synonyms": ["Unchangeable", "Irreversible", "Final"],
+    "antonyms": ["Reversible", "Changeable", "Revocable"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart215",
+    "word": "Introspective",
+    "banglaMeaning": "আত্মবিশ্লেষণী",
+    "example": "She is introspective.",
+    "synonyms": ["Reflective", "Self-examining", "Contemplative"],
+    "antonyms": ["Outward", "Extroverted", "Unreflective"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart216",
+    "word": "Ruminate",
+    "banglaMeaning": "ভাবা",
+    "example": "He ruminated deeply.",
+    "synonyms": ["Ponder", "Contemplate", "Meditate"],
+    "antonyms": ["Ignore", "Dismiss", "Overlook"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart217",
+    "word": "Substantive",
+    "banglaMeaning": "গুরুত্বপূর্ণ",
+    "example": "The meeting gave substantive results.",
+    "synonyms": ["Substantial", "Meaningful", "Significant"],
+    "antonyms": ["Trivial", "Insubstantial", "Superficial"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart218",
+    "word": "Tenable",
+    "banglaMeaning": "টেকসই/যুক্তিসংগত",
+    "example": "His claim is tenable.",
+    "synonyms": ["Defensible", "Valid", "Sound"],
+    "antonyms": ["Untenable", "Indefensible", "Unsound"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart219",
+    "word": "Cacophony",
+    "banglaMeaning": "কোলাহল",
+    "example": "The cacophony was loud.",
+    "synonyms": ["Discord", "Din", "Racket"],
+    "antonyms": ["Harmony", "Silence", "Melody"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart220",
+    "word": "Cadence",
+    "banglaMeaning": "ছন্দ",
+    "example": "Her cadence was smooth.",
+    "synonyms": ["Rhythm", "Meter", "Tempo"],
+    "antonyms": ["Monotone", "Discord", "Arrhythmia"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart221",
+    "word": "Incantation",
+    "banglaMeaning": "মন্ত্র",
+    "example": "He recited an incantation.",
+    "synonyms": ["Chant", "Spell", "Invocation"],
+    "antonyms": ["Silence", "Quiet", "Stillness"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart222",
+    "word": "Mellifluous",
+    "banglaMeaning": "মধুর",
+    "example": "Her voice was mellifluous.",
+    "synonyms": ["Sweet", "Melodious", "Dulcet"],
+    "antonyms": ["Harsh", "Grating", "Strident"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart223",
+    "word": "Vociferous",
+    "banglaMeaning": "উচ্চকণ্ঠ",
+    "example": "The protest was vociferous.",
+    "synonyms": ["Loud", "Clamorous", "Outspoken"],
+    "antonyms": ["Quiet", "Silent", "Muted"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart224",
+    "word": "Callow",
+    "banglaMeaning": "অনভিজ্ঞ",
+    "example": "The callow intern erred often.",
+    "synonyms": ["Immature", "Inexperienced", "Naive"],
+    "antonyms": ["Experienced", "Mature", "Seasoned"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart225",
+    "word": "Dilettante",
+    "banglaMeaning": "অপেশাদার",
+    "example": "He is a dilettante artist.",
+    "synonyms": ["Amateur", "Dabbler", "Nonprofessional"],
+    "antonyms": ["Professional", "Expert", "Specialist"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart226",
+    "word": "Mendicant",
+    "banglaMeaning": "ভিক্ষুক",
+    "example": "The mendicant begged daily.",
+    "synonyms": ["Beggar", "Panhandler", "Supplicant"],
+    "antonyms": ["Wealthy", "Benefactor", "Donor"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart227",
+    "word": "Paltry",
+    "banglaMeaning": "তুচ্ছ",
+    "example": "The salary was paltry.",
+    "synonyms": ["Meagre", "Petty", "Trifling"],
+    "antonyms": ["Substantial", "Generous", "Abundant"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart228",
+    "word": "Insolvent",
+    "banglaMeaning": "দেউলিয়া",
+    "example": "The firm became insolvent.",
+    "synonyms": ["Bankrupt", "Ruined", "Broke"],
+    "antonyms": ["Solvent", "Wealthy", "Prosperous"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart229",
+    "word": "Candor",
+    "banglaMeaning": "অকপটতা",
+    "example": "She spoke with candor.",
+    "synonyms": ["Frankness", "Honesty", "Directness"],
+    "antonyms": ["Deceit", "Dishonesty", "Evasiveness"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart230",
+    "word": "Credulous",
+    "banglaMeaning": "সহজে বিশ্বাসী",
+    "example": "The child was credulous.",
+    "synonyms": ["Gullible", "Naive", "Trusting"],
+    "antonyms": ["Skeptical", "Suspicious", "Cynical"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart231",
+    "word": "Credible",
+    "banglaMeaning": "বিশ্বাসযোগ্য",
+    "example": "The account was credible.",
+    "synonyms": ["Believable", "Plausible", "Reliable"],
+    "antonyms": ["Unbelievable", "Implausible", "Dubious"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart232",
+    "word": "Credence",
+    "banglaMeaning": "বিশ্বাস",
+    "example": "The claim gained credence.",
+    "synonyms": ["Belief", "Trust", "Acceptance"],
+    "antonyms": ["Doubt", "Disbelief", "Mistrust"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart233",
+    "word": "Impeccable",
+    "banglaMeaning": "নিখুঁত",
+    "example": "His manners were impeccable.",
+    "synonyms": ["Flawless", "Spotless", "Faultless"],
+    "antonyms": ["Flawed", "Imperfect", "Defective"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart234",
+    "word": "Manifest",
+    "banglaMeaning": "স্পষ্ট",
+    "example": "Joy was manifest.",
+    "synonyms": ["Obvious", "Evident", "Clear"],
+    "antonyms": ["Hidden", "Obscure", "Concealed"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart235",
+    "word": "Palpable",
+    "banglaMeaning": "স্পষ্ট/স্পর্শযোগ্য",
+    "example": "Tension was palpable.",
+    "synonyms": ["Tangible", "Evident", "Perceptible"],
+    "antonyms": ["Intangible", "Imperceptible", "Vague"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart236",
+    "word": "Patent",
+    "banglaMeaning": "স্পষ্ট",
+    "example": "It was a patent lie.",
+    "synonyms": ["Obvious", "Blatant", "Overt"],
+    "antonyms": ["Concealed", "Covert", "Hidden"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart237",
+    "word": "Pristine",
+    "banglaMeaning": "নির্মল",
+    "example": "The beach was pristine.",
+    "synonyms": ["Pure", "Spotless", "Untouched"],
+    "antonyms": ["Polluted", "Tainted", "Spoiled"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart238",
+    "word": "Salient",
+    "banglaMeaning": "গুরুত্বপূর্ণ",
+    "example": "Note the salient point.",
+    "synonyms": ["Prominent", "Noteworthy", "Key"],
+    "antonyms": ["Insignificant", "Minor", "Trivial"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart239",
+    "word": "Tangible",
+    "banglaMeaning": "বাস্তব",
+    "example": "There was tangible progress.",
+    "synonyms": ["Concrete", "Palpable", "Material"],
+    "antonyms": ["Intangible", "Abstract", "Immaterial"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart240",
+    "word": "Veracity",
+    "banglaMeaning": "সত্যতা",
+    "example": "His veracity was proven.",
+    "synonyms": ["Truthfulness", "Accuracy", "Honesty"],
+    "antonyms": ["Falsehood", "Deceit", "Dishonesty"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart241",
+    "word": "Catholic",
+    "banglaMeaning": "সর্বজনীন",
+    "example": "He has catholic tastes.",
+    "synonyms": ["Universal", "Broad", "All-embracing"],
+    "antonyms": ["Narrow", "Limited", "Restricted"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart242",
+    "word": "Culinary",
+    "banglaMeaning": "রান্না-সংক্রান্ত",
+    "example": "She studies culinary arts.",
+    "synonyms": ["Cooking", "Gastronomic", "Kitchen-related"],
+    "antonyms": ["Non-culinary", "Uncooked", "Raw"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart243",
+    "word": "Desiccate",
+    "banglaMeaning": "শুকিয়ে ফেলা",
+    "example": "Heat desiccated crops.",
+    "synonyms": ["Dry", "Dehydrate", "Parch"],
+    "antonyms": ["Moisten", "Hydrate", "Soak"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart244",
+    "word": "Emigrate",
+    "banglaMeaning": "দেশত্যাগ করা",
+    "example": "Many emigrate for work.",
+    "synonyms": ["Migrate", "Depart", "Relocate"],
+    "antonyms": ["Immigrate", "Arrive", "Settle"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart245",
+    "word": "Expatriate",
+    "banglaMeaning": "প্রবাসী",
+    "example": "He lived as an expatriate.",
+    "synonyms": ["Emigrant", "Exile", "Nonresident"],
+    "antonyms": ["Native", "Citizen", "Local"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart246",
+    "word": "Itinerant",
+    "banglaMeaning": "ভ্রাম্যমাণ",
+    "example": "The itinerant singer traveled.",
+    "synonyms": ["Wandering", "Nomadic", "Traveling"],
+    "antonyms": ["Settled", "Stationary", "Resident"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart247",
+    "word": "Itinerary",
+    "banglaMeaning": "ভ্রমণসূচি",
+    "example": "Check the itinerary.",
+    "synonyms": ["Schedule", "Route", "Plan"],
+    "antonyms": ["Disorder", "Improvisation", "Aimlessness"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart248",
+    "word": "Peripatetic",
+    "banglaMeaning": "ভ্রমণপ্রিয়",
+    "example": "His life is peripatetic.",
+    "synonyms": ["Traveling", "Itinerant", "Wandering"],
+    "antonyms": ["Stationary", "Settled", "Fixed"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart249",
+    "word": "Anachronism",
+    "banglaMeaning": "কালবৈষম্য",
+    "example": "It is an anachronism.",
+    "synonyms": ["Misplacement", "Out-of-time error", "Temporal mismatch"],
+    "antonyms": ["Accuracy", "Chronological fit", "Timeliness"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart250",
+    "word": "Chronic",
+    "banglaMeaning": "দীর্ঘস্থায়ী",
+    "example": "He has chronic illness.",
+    "synonyms": ["Persistent", "Long-term", "Ongoing"],
+    "antonyms": ["Temporary", "Acute", "Brief"],
+    "level": 5
+  },
+  {
+    "id": "wordsmart251",
+    "word": "Chronology",
+    "banglaMeaning": "কালক্রম",
+    "example": "The book shows chronology.",
+    "synonyms": ["Timeline", "Sequence", "Order"],
+    "antonyms": ["Chaos", "Disorder", "Confusion"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart252",
+    "word": "Chronological",
+    "banglaMeaning": "কালানুক্রমিক",
+    "example": "Arrange chronologically.",
+    "synonyms": ["Sequential", "Ordered", "Consecutive"],
+    "antonyms": ["Random", "Unordered", "Haphazard"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart253",
+    "word": "Chronicle",
+    "banglaMeaning": "ইতিহাস",
+    "example": "The story chronicles events.",
+    "synonyms": ["Record", "Account", "History"],
+    "antonyms": ["Ignore", "Suppress", "Conceal"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart254",
+    "word": "Reiterated",
+    "banglaMeaning": "পুনরাবৃত্ত",
+    "example": "He reiterated the point.",
+    "synonyms": ["Repeated", "Restated", "Reaffirmed"],
+    "antonyms": ["Once", "Retracted", "Withdrawn"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart255",
+    "word": "Martial",
+    "banglaMeaning": "সামরিক",
+    "example": "The country observed martial law for several months.",
+    "synonyms": ["Military", "Warlike", "Soldierly"],
+    "antonyms": ["Civilian", "Peaceful", "Civil"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart256",
+    "word": "Martyr",
+    "banglaMeaning": "শহীদ",
+    "example": "Many freedom fighters became martyrs in 1971.",
+    "synonyms": ["Sacrificial victim", "Sufferer", "Fallen hero"],
+    "antonyms": ["Survivor", "Persecutor", "Executioner"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart257",
+    "word": "Mercenary",
+    "banglaMeaning": "ভাড়াটে সৈনিক",
+    "example": "The mercenary fought only for money, not for any cause.",
+    "synonyms": ["Hired soldier", "Profit-driven", "Venal"],
+    "antonyms": ["Idealistic fighter", "Volunteer", "Patriot"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart258",
+    "word": "Extrovert",
+    "banglaMeaning": "বহির্মুখী",
+    "example": "Being an extrovert, she enjoys large parties and social gatherings.",
+    "synonyms": ["Outgoing", "Sociable", "Gregarious"],
+    "antonyms": ["Introvert", "Reclusive", "Withdrawn"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart259",
+    "word": "Mercurial",
+    "banglaMeaning": "চঞ্চল",
+    "example": "His mercurial mood changes made him unpredictable.",
+    "synonyms": ["Fickle", "Volatile", "Capricious"],
+    "antonyms": ["Stable", "Steady", "Constant"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart260",
+    "word": "Myopia",
+    "banglaMeaning": "স্বল্পদৃষ্টি/সংকীর্ণতা",
+    "example": "His political myopia prevented him from seeing long-term consequences.",
+    "synonyms": ["Short-sightedness", "Narrow-mindedness", "Shortsightedness"],
+    "antonyms": ["Foresight", "Far-sightedness", "Vision"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart261",
+    "word": "Obsequious",
+    "banglaMeaning": "তোয়াজকারী",
+    "example": "The obsequious assistant agreed with everything the boss said.",
+    "synonyms": ["Servile", "Fawning", "Syrupy"],
+    "antonyms": ["Independent", "Assertive", "Defiant"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart262",
+    "word": "Paternal",
+    "banglaMeaning": "পিতৃসুলভ",
+    "example": "He gave paternal advice to the young employees.",
+    "synonyms": ["Fatherly", "Paternalistic", "Protective"],
+    "antonyms": ["Maternal", "Harsh", "Neglectful"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart263",
+    "word": "Patronize",
+    "banglaMeaning": "পৃষ্ঠপোষকতা করা / উপেক্ষা করা",
+    "example": "The rich man liked to patronize local artists.",
+    "synonyms": ["Support", "Condescend", "Sponsor"],
+    "antonyms": ["Ignore", "Boycott", "Neglect"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart264",
+    "word": "Pedantic",
+    "banglaMeaning": "পণ্ডিত্যাভিমানী",
+    "example": "His pedantic explanations made simple topics complicated.",
+    "synonyms": ["Overly scholarly", "Pedagogical", "Nitpicky"],
+    "antonyms": ["Simple", "Plain", "Accessible"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart265",
+    "word": "Petulant",
+    "banglaMeaning": "খিটখিটে / বিরক্ত",
+    "example": "The petulant child threw a tantrum when denied candy.",
+    "synonyms": ["Irritable", "Peevish", "Snappish"],
+    "antonyms": ["Good-tempered", "Patient", "Amiable"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart266",
+    "word": "Prepossess",
+    "banglaMeaning": "পূর্বধারণা তৈরি করা",
+    "example": "Her kind smile prepossessed everyone in her favour.",
+    "synonyms": ["Prejudice favourably", "Win over", "Bias"],
+    "antonyms": ["Alienate", "Repel", "Turn off"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart267",
+    "word": "Protagonist",
+    "banglaMeaning": "প্রধান চরিত্র",
+    "example": "The protagonist of the novel fought against injustice.",
+    "synonyms": ["Hero", "Lead character", "Champion"],
+    "antonyms": ["Antagonist", "Villain", "Opponent"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart268",
+    "word": "Sanctimonious",
+    "banglaMeaning": "ভণ্ড ধার্মিক",
+    "example": "His sanctimonious lectures on honesty were hypocritical.",
+    "synonyms": ["Self-righteous", "Pious", "Hypocritical"],
+    "antonyms": ["Humble", "Modest", "Sincere"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart269",
+    "word": "Servile",
+    "banglaMeaning": "দাসসুলভ",
+    "example": "The servile employee never questioned his boss.",
+    "synonyms": ["Submissive", "Obsequious", "Fawning"],
+    "antonyms": ["Assertive", "Independent", "Dominant"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart270",
+    "word": "Slavish",
+    "banglaMeaning": "অন্ধ অনুকরণকারী",
+    "example": "His slavish imitation of Western culture was criticized.",
+    "synonyms": ["Imitative", "Derivative", "Blind"],
+    "antonyms": ["Original", "Independent", "Creative"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart271",
+    "word": "Solicitous",
+    "banglaMeaning": "উদ্বিগ্ন / যত্নশীল",
+    "example": "She was solicitous about her elderly parents’ health.",
+    "synonyms": ["Concerned", "Attentive", "Caring"],
+    "antonyms": ["Indifferent", "Uncaring", "Neglectful"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart272",
+    "word": "Insubordinate",
+    "banglaMeaning": "অবাধ্য",
+    "example": "The insubordinate soldier was punished severely.",
+    "synonyms": ["Disobedient", "Defiant", "Mutinous"],
+    "antonyms": ["Obedient", "Compliant", "Disciplined"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart273",
+    "word": "Sycophant",
+    "banglaMeaning": "চাটুকার",
+    "example": "The sycophant praised the leader excessively to gain favour.",
+    "synonyms": ["Flatterer", "Toady", "Yes-man"],
+    "antonyms": ["Critic", "Detractor", "Whistleblower"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart274",
+    "word": "Temerity",
+    "banglaMeaning": "দুঃসাহস",
+    "example": "He had the temerity to argue with the principal.",
+    "synonyms": ["Audacity", "Impudence", "Rashness"],
+    "antonyms": ["Caution", "Timidity", "Prudence"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart275",
+    "word": "Unwitting",
+    "banglaMeaning": "অনিচ্ছাকৃত",
+    "example": "His unwitting remark hurt her feelings.",
+    "synonyms": ["Unintentional", "Inadvertent", "Unknowing"],
+    "antonyms": ["Deliberate", "Intentional", "Witting"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart276",
+    "word": "Vacillate",
+    "banglaMeaning": "দ্বিধা করা",
+    "example": "She began to vacillate between two job offers.",
+    "synonyms": ["Waver", "Hesitate", "Fluctuate"],
+    "antonyms": ["Decide", "Resolve", "Commit"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart277",
+    "word": "Virtuoso",
+    "banglaMeaning": "কুশলী / দক্ষ",
+    "example": "The violin virtuoso received a standing ovation.",
+    "synonyms": ["Master", "Maestro", "Prodigy"],
+    "antonyms": ["Amateur", "Novice", "Dilettante"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart278",
+    "word": "Visionary",
+    "banglaMeaning": "স্বপ্নদ্রষ্টা",
+    "example": "The visionary leader dreamed of a developed Bangladesh.",
+    "synonyms": ["Idealist", "Dreamer", "Farsighted"],
+    "antonyms": ["Realist", "Pragmatist", "Shortsighted"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart279",
+    "word": "Volition",
+    "banglaMeaning": "ইচ্ছাশক্তি",
+    "example": "He left the job of his own volition.",
+    "synonyms": ["Will", "Choice", "Discretion"],
+    "antonyms": ["Compulsion", "Coercion", "Force"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart280",
+    "word": "Wanton",
+    "banglaMeaning": "অসংযত / নিষ্ঠুর",
+    "example": "The wanton destruction of the forest angered environmentalists.",
+    "synonyms": ["Reckless", "Cruel", "Malicious"],
+    "antonyms": ["Restrained", "Merciful", "Deliberate"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart281",
+    "word": "Qualitative",
+    "banglaMeaning": "গুণগত",
+    "example": "The qualitative analysis showed improvement in teaching standards.",
+    "synonyms": ["Based on quality", "Descriptive", "Attribute-based"],
+    "antonyms": ["Quantitative", "Numerical", "Measurable"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart282",
+    "word": "Quantitative",
+    "banglaMeaning": "পরিমাণগত",
+    "example": "Quantitative data revealed a 15% rise in sales.",
+    "synonyms": ["Based on quantity", "Numerical", "Measurable"],
+    "antonyms": ["Qualitative", "Descriptive", "Non-numerical"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart283",
+    "word": "Redolent",
+    "banglaMeaning": "সুগন্ধযুক্ত",
+    "example": "The kitchen was redolent with the aroma of fresh biryani.",
+    "synonyms": ["Fragrant", "Aromatic", "Scented"],
+    "antonyms": ["Odourless", "Scentless", "Foul"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart284",
+    "word": "Sensory",
+    "banglaMeaning": "ইন্দ্রিয়গ্রাহ্য",
+    "example": "The sensory experience of the fair was unforgettable.",
+    "synonyms": ["Relating to senses", "Perceptual", "Sensational"],
+    "antonyms": ["Non-sensory", "Mental", "Abstract"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart285",
+    "word": "Sensual",
+    "banglaMeaning": "ইন্দ্রিয়সুখপ্রিয়",
+    "example": "The sensual dance performance captivated the audience.",
+    "synonyms": ["Physical pleasure", "Sensuous", "Carnal"],
+    "antonyms": ["Spiritual", "Ascetic", "Pure"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart286",
+    "word": "Sensuous",
+    "banglaMeaning": "ইন্দ্রিয়মুখর",
+    "example": "The sensuous music created a romantic mood.",
+    "synonyms": ["Appealing to senses", "Sensual", "Evocative"],
+    "antonyms": ["Dull", "Uninspiring", "Bland"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart287",
+    "word": "Sentient",
+    "banglaMeaning": "চেতনাসম্পন্ন",
+    "example": "Animals are sentient beings and feel pain.",
+    "synonyms": ["Conscious", "Feeling", "Aware"],
+    "antonyms": ["Inanimate", "Unconscious", "Lifeless"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart288",
+    "word": "Stratum",
+    "banglaMeaning": "স্তর",
+    "example": "The society is divided into different social strata.",
+    "synonyms": ["Layer", "Tier", "Level"],
+    "antonyms": ["Uniformity", "Homogeneity", "Flatness"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart289",
+    "word": "Utilitarian",
+    "banglaMeaning": "উপযোগবাদী",
+    "example": "The bridge was built with a purely utilitarian design.",
+    "synonyms": ["Practical", "Functional", "Pragmatic"],
+    "antonyms": ["Decorative", "Ornamental", "Impractical"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart290",
+    "word": "Vocation",
+    "banglaMeaning": "পেশা",
+    "example": "Teaching is her true vocation in life.",
+    "synonyms": ["Calling", "Profession", "Career"],
+    "antonyms": ["Hobby", "Pastime", "Avocation"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart291",
+    "word": "Volatile",
+    "banglaMeaning": "পরিবর্তনশীল",
+    "example": "Political tensions in the region remain volatile ahead of the election.",
+    "synonyms": ["Unstable", "Erratic", "Unpredictable"],
+    "antonyms": ["Stable", "Steady", "Constant"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart292",
+    "word": "Alloy",
+    "banglaMeaning": "মিশ্র ধাতু",
+    "example": "Aircraft frames often use a lightweight aluminum alloy for strength.",
+    "synonyms": ["Mixture", "Blend", "Amalgam"],
+    "antonyms": ["Pure metal", "Element", "Purity"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart293",
+    "word": "Aloof",
+    "banglaMeaning": "একাকী/আলাদা",
+    "example": "Despite the lively office party, he stayed aloof near the window.",
+    "synonyms": ["Detached", "Distant", "Reserved"],
+    "antonyms": ["Friendly", "Sociable", "Approachable"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart294",
+    "word": "Ambience",
+    "banglaMeaning": "পরিবেশ",
+    "example": "Soft lighting and acoustic music gave the cafe a warm ambience.",
+    "synonyms": ["Atmosphere", "Mood", "Setting"],
+    "antonyms": ["Chaos", "Discord", "Dissonance"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart295",
+    "word": "Analogy",
+    "banglaMeaning": "তুলনা",
+    "example": "She explained computer memory using an analogy of a library desk.",
+    "synonyms": ["Comparison", "Parallel", "Similarity"],
+    "antonyms": ["Difference", "Contrast", "Dissimilarity"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart296",
+    "word": "Antithesis",
+    "banglaMeaning": "বিপরীত",
+    "example": "His reckless spending is the antithesis of her careful budgeting.",
+    "synonyms": ["Opposite", "Contrast", "Converse"],
+    "antonyms": ["Similarity", "Equivalent", "Match"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart297",
+    "word": "Aphorism",
+    "banglaMeaning": "প্রবাদ",
+    "example": "The speaker opened with a witty aphorism on time management.",
+    "synonyms": ["Maxim", "Adage", "Epigram"],
+    "antonyms": ["Lengthy speech", "Rambling", "Disquisition"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart298",
+    "word": "Apocalypse",
+    "banglaMeaning": "মহাপ্রলয়",
+    "example": "The novel depicts a quiet world rebuilding after a global apocalypse.",
+    "synonyms": ["Catastrophe", "Disaster", "Doomsday"],
+    "antonyms": ["Creation", "Renewal", "Salvation"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart299",
+    "word": "Appease",
+    "banglaMeaning": "শান্ত করা",
+    "example": "Offering a full refund helped appease the frustrated client.",
+    "synonyms": ["Pacify", "Placate", "Mollify"],
+    "antonyms": ["Provoke", "Enrage", "Aggravate"],
+    "level": 6
+  },
+  {
+    "id": "wordsmart300",
+    "word": "Apprehensive",
+    "banglaMeaning": "শঙ্কিত",
+    "example": "Many passengers felt apprehensive as the storm clouds gathered.",
+    "synonyms": ["Anxious", "Uneasy", "Fearful"],
+    "antonyms": ["Confident", "Calm", "Assured"],
+    "level": 6
+  }
+]
