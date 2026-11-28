@@ -23,11 +23,11 @@
     {
       "id": "col003",
       "name": "Phrasal Verbs",
-      "description": "Common and useful English phrasal verbs with meanings and examples.",
-      "category": "Idioms and Phrases",
+      "description": "High Frequency English word. Very important for competitive exams",
+      "category": "Vocabulary",
       "icon": "📚",
-      "wordCount": 200,
-      "levels": 3,
+      "wordCount": 333,
+      "levels": 6,
       "file": "barron333.json"
     },
     {
