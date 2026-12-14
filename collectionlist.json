@@ -59,6 +59,16 @@
       "wordCount": 300,
       "levels": 10,
       "file": "bangla-words.json"
+    },
+{
+      "id": "col007",
+      "name": "Time of History (Sal)",
+      "description": "Popular Event time and short description.",
+      "category": "Time",
+      "icon": "✨",
+      "wordCount": 150,
+      "levels": 4,
+      "file": "sal.json"
     }
   ]
 }
